@@ -77743,12 +77743,12 @@ mono off
 advchar "10"
 langjp:dwave_jp 0, but_1e785:「………それが、婚約指輪を渡されて、@:dwave_jp 0, but_1e786:そこで、/
 sl
-langjp:voicedelay 3850:^^……おしまいかよ。」\
+langjp:voicedelay 730:dwave_jp 0, but_1e787:^^……おしまいかよ。」\
 ;＜戦人
 advchar "10"
 langen:dwave_eng 0, but_1e785:^"......So then she was given an engagement ring, ^@/
 sl
-langen:voicedelay 3850:dwave_eng 0, but_1e787^...and it all ended right there?"^\
+langen:voicedelay 3850:dwave_eng 0, but_1e786:voicedelay 730:dwave_eng 0, but_1e787^...and it all ended right there?"^\
 ;TODO: Manually insert jes_1e490 for japanese only
 advchar "04"
 langjp:dwave_jp 0, jes_1e488:^^!s1「……価値観は人それぞれだけどよ。@:dwave_jp 0, jes_1e489:……男から求婚されるってのは、@:dwave_jp 0, jes_1e490:………ある意味、/
@@ -92791,7 +92791,7 @@ bg black,25
 bg o_beach_1a,22
 
 advchar "15"
-langjp:dwave_eng 0, sha_2e83^^!s1「……想像だけは、/
+langjp:dwave_jp 0, sha_2e83^^!s1「……想像だけは、/
 sl
 langjp:voicedelay 1680:dwave_jp 0, sha_2e84:^^……してました。@:dwave_jp 0, sha_2e85:いえそのあの！@:dwave_jp 0, sha_2e86:　想像というよりは、その、/
 sl
@@ -128884,9 +128884,9 @@ ld c,$KA2_ikariA3,80
 wait 1000
 
 advchar "16"
-langjp:dwave_jp 0, kan_2e528:「…あいつはお館様の財産を独り占めするために、台風が過ぎ去るまでに、どんな手を使ってでも皆殺しにする気なんだ。@あいつはそうするとはっきり僕に言ったよ。」\
+langjp:dwave_jp 0, kan_2e528:「…あいつはお館様の財産を独り占めするために、台風が過ぎ去るまでに、どんな手を使ってでも皆殺しにする気なんだ。@:dwave_jp 0, kan_2e529:あいつはそうするとはっきり僕に言ったよ。」\
 ;＜嘉音
-langen:dwave_eng 0, kan_2e528:^"...She wants to kill everyone by any means necessary before the typhoon passes, so that she can have the Master's wealth all to herself.^@^  She told me that clearly."^\
+langen:dwave_eng 0, kan_2e528:^"...She wants to kill everyone by any means necessary before the typhoon passes, so that she can have the Master's wealth all to herself.^@:dwave_eng 0, kan_2e529:^  She told me that clearly."^\
 
 bg G1F_R1aR,0
 ld l,$GOH_iiwakeA2,23
@@ -191259,11 +191259,10 @@ langen:dwave_eng 0, but_3e1458:^  ...Once I thought that 0715 might refer to Jul
 
 ;cl l,24
 ;ld l,$JES_OdorokiA1,23
-;TODO: insert jes_3e147 at start of line
 advchar "04"
 langjp:dwave_jp 0, jes_3e147:「…………何で戦人の誕生日がこんなとこに書いてあるんだよ。@:dwave_jp 0, jes_3e148:そして１１月２９日って何だよ…。」\
 ;＜朱志香
-langen:dwave_eng 0, jes_3e148:^"......Why would your birthday be written in a place like this?  And what's up with November 29...?"^\
+langen:dwave_eng 0, jes_3e147:^"......Why would your birthday be written in a place like this?^@:dwave_eng 0, jes_3e148:^  And what's up with November 29...?"^\
 
 ;ld r,$BUT_NiramuA3,80
 
